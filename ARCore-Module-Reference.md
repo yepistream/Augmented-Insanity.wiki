@@ -156,7 +156,7 @@ Three threads in this module:
   width: 0` repeatedly. Not a problem; we do not give ARCore a
   render surface.
 - **JNI-attach warnings on internal threads.** See
-  [Known Issues](Known-Issues.md). Benign.
+  [Known Issues](Known-Issues). Benign.
 
 ## Building
 

@@ -64,7 +64,7 @@ Notable choices:
 - `Implemented_Functions` lists exactly one hook,
   `aug_deviceGetTrackedPose`. That is the synthetic name for the
   IPC `device_get_tracked_pose` call (see
-  [IPC Hook Dispatch](IPC-Hook-Dispatch.md)).
+  [IPC Hook Dispatch](IPC-Hook-Dispatch)).
 
 ## head_sway.cpp -- the structure
 

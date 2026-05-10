@@ -145,7 +145,7 @@ Outputs: `samples/<name>/build/<name>.augins` (or
 
 Each sample's `build.gradle` defines a corresponding `install*Augins`
 task that runs the build and `adb push`'s the result. Equivalent to
-the manual sequence in [README.md](../../README.md), automated:
+the manual sequence in [README.md](https://github.com/yepistream/Augmented-Insanity/blob/main/README.md), automated:
 
 ```
 .\gradlew :samples:augins-arcore-headpose:installArcoreHeadposeAugins

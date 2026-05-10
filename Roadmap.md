@@ -16,8 +16,8 @@ Today: `augins_stub_xdevs_install` runs AFTER `xrt_instance_create_system`,
 requiring a post-hoc patch to the space overseer
 (`b_space_overseer_link_space_to_device`) and producing a misleading
 `In roles: <none>` log line. See
-[Stub Xdev Factory](Stub-Xdev-Factory.md) and
-[Known Issues](Known-Issues.md).
+[Stub Xdev Factory](Stub-Xdev-Factory) and
+[Known Issues](Known-Issues).
 
 Plan: hook into the system-builder pipeline so module-advertised xdevs
 are present in the initial xdev list passed to
@@ -26,7 +26,7 @@ log both go away.
 
 ### Fix the 11x lifecycle hook duplication
 
-See [Known Issues](Known-Issues.md). Bisection in progress; root cause
+See [Known Issues](Known-Issues). Bisection in progress; root cause
 not yet identified.
 
 ### Per-module calibration activity
@@ -34,7 +34,7 @@ not yet identified.
 Today: the Mercury hand-tracking module reads camera intrinsics from
 ARCore at first frame. No mechanism to override with a calibrated
 chessboard intrinsics file. See
-[Calibration Activity](Calibration-Activity.md).
+[Calibration Activity](Calibration-Activity).
 
 Plan: ship `HandCameraCalibrationActivity` as part of the runtime APK.
 Stops the runtime service, runs the chessboard capture flow, writes

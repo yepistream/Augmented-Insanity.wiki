@@ -8,7 +8,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 How to write, build, and package a `.augins` module from scratch.
 
 For a worked example with full source code, read
-[Module Example Walkthrough](Module-Example-Walkthrough.md) and look
+[Module Example Walkthrough](Module-Example-Walkthrough) and look
 at `module-example/augins-head-sway/`.
 
 ## Decide on the build mode
@@ -61,7 +61,7 @@ zip.
 ## Manifest
 
 Every module ships a `metadata.json` at the root of the `.augins`
-zip. See [Manifest Schema](Manifest-Schema.md) for the full
+zip. See [Manifest Schema](Manifest-Schema) for the full
 reference. Minimum:
 
 ```json
@@ -115,7 +115,7 @@ xrLocateSpace(void *ics, void *msg, void *reply, void *unused)
 }
 ```
 
-See [IPC Hook Dispatch](IPC-Hook-Dispatch.md) for the dispatch
+See [IPC Hook Dispatch](IPC-Hook-Dispatch) for the dispatch
 calling convention.
 
 ## CMakeLists.txt (Pattern A)

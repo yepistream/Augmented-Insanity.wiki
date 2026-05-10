@@ -25,7 +25,7 @@ Mandatory entries:
   because the loader does `dlopen("<module-id>.so", ...)`. No `lib`
   prefix.
 - `metadata.json` -- the manifest. See
-  [Manifest Schema](Manifest-Schema.md).
+  [Manifest Schema](Manifest-Schema).
 
 Optional entries:
 
@@ -144,8 +144,8 @@ unrecoverable errors that compromise other modules and *(even thous seperate by 
 
 ## See also
 
-- [Manifest Schema](Manifest-Schema.md) for `metadata.json` fields.
-- [Host API Reference](Host-API-Reference.md) for the function
+- [Manifest Schema](Manifest-Schema) for `metadata.json` fields.
+- [Host API Reference](Host-API-Reference) for the function
   table modules receive.
-- [IPC Hook Dispatch](IPC-Hook-Dispatch.md) for the dispatch
+- [IPC Hook Dispatch](IPC-Hook-Dispatch) for the dispatch
   details.

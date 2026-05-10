@@ -76,7 +76,7 @@ factory then walks in and patches.
 
 Hooking into the system-builder pipeline (`target_lists.c` and the
 target-builder protocol) requires a more invasive change. I picked
-the post-hoc approach to test the head-tracking + hand-tracking pair, the cleanup is on the [Roadmap](Roadmap.md).
+the post-hoc approach to test the head-tracking + hand-tracking pair, the cleanup is on the [Roadmap](Roadmap).
 
 ## Why post-hoc is a problem
 
@@ -106,7 +106,7 @@ post-hoc patch goes away; the misleading log goes away;
 
 *NOTICE: Again this is not a method that will stay*
 
-This is one of the items in [Roadmap](Roadmap.md) under
+This is one of the items in [Roadmap](Roadmap) under
 "short-term".
 
 ## Adding a new feature bit
@@ -127,5 +127,5 @@ To wire up a new system-property bit (e.g. eye tracking):
    (e.g. `register_eye_tracker(cb)`); bump
    `AUG_HOST_API_VERSION`.
 5. Document the new manifest token in
-   [Manifest Schema](Manifest-Schema.md) and the new host API
-   helper in [Host API Reference](Host-API-Reference.md).
+   [Manifest Schema](Manifest-Schema) and the new host API
+   helper in [Host API Reference](Host-API-Reference).

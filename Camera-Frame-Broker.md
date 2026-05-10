@@ -125,9 +125,9 @@ queries hand joints (the lazy-subscribe pattern).
 
 ## See also
 
-- [Host API Reference](Host-API-Reference.md) for the function
+- [Host API Reference](Host-API-Reference) for the function
   signatures.
-- [ARCore Module Reference](ARCore-Module-Reference.md) for the
+- [ARCore Module Reference](ARCore-Module-Reference) for the
   current sole producer.
-- [Mercury Module Reference](Mercury-Module-Reference.md) for the
+- [Mercury Module Reference](Mercury-Module-Reference) for the
   current sole subscriber.

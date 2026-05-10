@@ -54,7 +54,7 @@ contention is not an issue, but the first second is unavoidable.
 few seconds after Mercury starts. Does not affect modules that do not
 trigger Mercury (head-pose-only clients).
 
-**Tracking.** [Mercury Module Reference](Mercury-Module-Reference.md).
+**Tracking.** [Mercury Module Reference](Mercury-Module-Reference).
 Mitigations already in place: `setpriority` nice +10 on the worker
 thread; `kDecimateEveryN = 3` frame decimation in
 `samples/augins-mercury-handtracking-arcore/mercury_arcore_module.cpp`.
@@ -79,7 +79,7 @@ immediately afterward.
 
 **Impact.** Cosmetic. Hand tracking works regardless of this log.
 
-**Tracking.** [Stub Xdev Factory](Stub-Xdev-Factory.md). Resolves when
+**Tracking.** [Stub Xdev Factory](Stub-Xdev-Factory). Resolves when
 the stub-xdev refactor moves installation into the system-builder
 pipeline.
 
@@ -97,7 +97,7 @@ are already in the runtime APK or the system.
 bridge) must currently arrange for that class to be present in the
 runtime APK. The Mercury USB module is blocked on this.
 
-**Tracking.** [Roadmap](Roadmap.md) -- "Module-provided Activities and
+**Tracking.** [Roadmap](Roadmap) -- "Module-provided Activities and
 DEX-loading".
 
 ## ARCore JNI-attach warnings

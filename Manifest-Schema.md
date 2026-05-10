@@ -121,7 +121,7 @@ Hooks not listed here are not registered, even if the symbol is
 exported.
 
 Currently recognised names (see
-[IPC Hook Dispatch](IPC-Hook-Dispatch.md) for the full list and
+[IPC Hook Dispatch](IPC-Hook-Dispatch) for the full list and
 how to add new ones):
 
 - OpenXR-derived: `xrCreateSession`, `xrBeginSession`,
@@ -189,4 +189,4 @@ itself. It uses the host API (`register_hand_tracker`,
 
 There is no formal JSON schema validator yet; structural checks
 happen in `augins_dispatch.cpp::parse_module`. A schema-driven
-validator is a candidate for [Roadmap](Roadmap.md).
+validator is a candidate for [Roadmap](Roadmap).

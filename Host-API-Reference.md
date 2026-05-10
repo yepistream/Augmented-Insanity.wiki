@@ -137,7 +137,7 @@ subscribers must memcpy if they need to retain.
 intrinsics. Subscribers that need intrinsics should drop frames
 without intrinsics and wait.
 
-See [Camera Frame Broker](Camera-Frame-Broker.md) for the design
+See [Camera Frame Broker](Camera-Frame-Broker) for the design
 contract.
 
 ### `subscribe_camera_frame(cb, userdata)`

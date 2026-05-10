@@ -136,7 +136,7 @@ Three integration points:
 - **Calibration via JSON only.** No UI yet. The module reads
   `hand_camera.json` from its data dir if present; otherwise
   falls back to ARCore's published intrinsics. See
-  [Calibration Activity](Calibration-Activity.md).
+  [Calibration Activity](Calibration-Activity).
 - **Mono only.** Mercury's stereo path exists upstream but the
   module is wired for the mono case. Adding stereo would require
   a second camera source (which Android phones do not generally

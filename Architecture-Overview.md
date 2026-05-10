@@ -83,7 +83,7 @@ sequence on the service side:
 8. After all hooks return, the (possibly modified) reply is sent back
    to the client.
 
-See [IPC Hook Dispatch](IPC-Hook-Dispatch.md) for the data structures
+See [IPC Hook Dispatch](IPC-Hook-Dispatch) for the data structures
 and code paths in detail.
 
 ## Side channels
@@ -93,16 +93,16 @@ A few cross-module concerns do not fit the pure IPC-hook model:
 - **Camera frames.** Example: Only one ARCore session can exist per process, so
   the head-pose module owns it. Other modules subscribe to the
   resulting Y-plane via the host-API frame broker. See
-  [Camera Frame Broker](Camera-Frame-Broker.md). [ ***WILL BE CHANGED IN FUTURE UPDATES*** ]
+  [Camera Frame Broker](Camera-Frame-Broker). [ ***WILL BE CHANGED IN FUTURE UPDATES*** ]
 - **Hand-tracker xdevs.** The runtime fabricates stub `xrt_device`
   instances when modules advertise hand tracking; queries from the
   client's xrLocateHandJointsEXT bottom out in the module-registered
   callback via the host API's `register_hand_tracker`. See
-  [Stub Xdev Factory](Stub-Xdev-Factory.md).
+  [Stub Xdev Factory](Stub-Xdev-Factory).
 - **Per-module data dir.** Each `.augins` zip is extracted into its
   own directory; the host API exposes that path to the module via
   `get_module_data_dir()`. See
-  [Host API Reference](Host-API-Reference.md).
+  [Host API Reference](Host-API-Reference).
 
 ## What is NOT modular
 
@@ -117,8 +117,8 @@ I'm planning to implement modularity into this ones too, but as they are very *f
 
 ## See next
 
-- [Module System](Module-System.md) for the lifecycle and loader.
-- [Host API Reference](Host-API-Reference.md) for what modules can
+- [Module System](Module-System) for the lifecycle and loader.
+- [Host API Reference](Host-API-Reference) for what modules can
   call on the runtime side.
-- [Module Example Walkthrough](Module-Example-Walkthrough.md) for a
+- [Module Example Walkthrough](Module-Example-Walkthrough) for a
   worked example.

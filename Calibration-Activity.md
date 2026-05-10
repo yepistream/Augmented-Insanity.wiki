@@ -48,7 +48,7 @@ it lands, the USB variant) and routes to the appropriate flow:
 ### USB variant
 
 - Open the USB camera via the runtime's USB device helper
-  (planned as a host API addition, see [Roadmap](Roadmap.md)).
+  (planned as a host API addition, see [Roadmap](Roadmap)).
 - Run a chessboard capture flow (10-20 frames, OpenCV pose
   estimation, intrinsics + distortion).
 - Write `hand_camera.json` into the runtime's private data dir.
@@ -76,7 +76,7 @@ back to the broker-provided ARCore intrinsics otherwise.
 ## Why not a module-bundled UI
 
 The user's preferred long-term answer is "modules ship their own UIs
-via DEX-loading" (see [Roadmap](Roadmap.md)). When that lands, the
+via DEX-loading" (see [Roadmap](Roadmap)). When that lands, the
 Mercury module would ship its own calibration Fragment and the
 runtime APK's `ModuleHostActivity` would render it. At that point,
 this Activity in the runtime APK becomes redundant and gets removed.

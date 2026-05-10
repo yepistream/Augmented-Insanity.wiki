@@ -163,7 +163,7 @@ the table:
    include the generated header), add a setter to
    `augins_host_api.cpp`. Bump `AUG_HOST_API_VERSION` if doing so
    adds a new field to the table.
-4. Update [Host API Reference](Host-API-Reference.md) and this
+4. Update [Host API Reference](Host-API-Reference) and this
    page.
 
 ## Example: the `aug_deviceGetTrackedPose` hook
@@ -200,5 +200,5 @@ adb logcat -s "AugIns.ARCore:*" "AugIns.MercuryARCore:*" "AugInsHeadSway:*"
 ```
 
 A successful hook fire produces a single log line per IPC call (or
-should -- see [Known Issues](Known-Issues.md) for the 11x
+should -- see [Known Issues](Known-Issues) for the 11x
 duplication bug).
